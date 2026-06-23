@@ -1,2 +1,2 @@
-# voltascript
-An interpreted programming language made in C++
+# Voltascript
+An interpreted programming language made in C++ for game development
